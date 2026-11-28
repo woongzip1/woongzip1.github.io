@@ -26,8 +26,8 @@ latest_posts:
 Hello! I am a Ph.D. student in EECS at [MIT](https://www.eecs.mit.edu/), working with Prof. [Paris Smaragdis](https://www.mit.edu/~paris/). <br>I received my B.S. and M.S. in Electrical and Electronic Engineering from [Yonsei University](https://www.yonsei.ac.kr/sites/en_sc/index.do) (South Korea) and worked at [DSPAI Lab](http://dsp.yonsei.ac.kr/) with Prof. [Hong-Goo Kang](https://scholar.google.com/citations?user=YsD8KCYAAAAJ&hl=en). 
 <br>My primary research goal is to bridge the gap between classic signal processing and machine learning, with interests spanning `audio and speech processing`, `audio compression`, and `deep generative models`.
 
-My first research experience as an undergraduate at the [SRIP Lab](http://srip.yonsei.ac.kr/xe/) involved implementing and analyzing traditional image signal processing algorithms such as `denoising`, `demosaicing`, and `super-resolution`. This interest in combining established algorithms with data-driven approaches has continued throughout my graduate studies.
+My first research experience as an undergraduate at the [SRIP Lab](http://srip.yonsei.ac.kr/xe/) involved traditional image signal processing algorithms such as `denoising`, `demosaicing`, and `super-resolution`. During my M.S., I focused on `neural audio codecs` and `audio super-resolution`, with additional experience in `multilingual speech processing`. Specifically, I worked on neural non-blind bandwidth extension for legacy audio codecs and blind audio super-resolution using flow matching.
 
-During my M.S., I focused on `neural audio codecs` and `audio super-resolution`. Specifically, I worked on non-blind bandwidth extension using side information for legacy audio codec enhancement, as well as blind audio super-resolution using flow matching, where both approaches are grounded in `time-frequency and subband analysis`. Currently, my research interests extend to audio tokenization and generative models for audio, with additional experience in `multilingual speech processing`.
+Currently, I am working on sampling-rate-agnostic `time-frequency representations` and domain translation for audio signals.
 
 <br>
