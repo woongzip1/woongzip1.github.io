@@ -17,9 +17,21 @@ body {
   }
 }
 
+// Room for the fixed navbar. progress-bar.js later overwrites this inline with
+// the navbar's measured height, so the value here must already match it or
+// the whole page hops when the script runs (it used to be a flat 56px: a
+// 3px drop on desktop, a 13px jump up on phones).
+//   desktop: 1px border + 2 x 8px navbar padding + nav link
+//            (2 x 8px padding + 15.2px font x 1.7 line-height) = 58.84px
+//   phone:   1px border + 2 x 8px navbar padding + 26px toggler = 43px
+// Plain px on purpose: the production CSS minifier strips the spaces around
+// "+" inside calc(), which silently invalidates the whole declaration.
 body.fixed-top-nav {
-  // Add some padding for the nav-bar.
-  padding-top: 56px;
+  padding-top: 58.84px;
+
+  @media (max-width: 575.98px) {
+    padding-top: 43px;
+  }
 }
 
 body.sticky-bottom-footer {
