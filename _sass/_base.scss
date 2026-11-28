@@ -530,6 +530,22 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Inline SVG icons in the navbar (theme toggle, search), sized like the icon
+// font glyphs they replaced: a 1em square on a line of its own height. The
+// theme-toggle <i>s also get display/padding by id from _themes.scss.
+.nav-icon {
+  display: inline-block;
+  font-style: normal;
+  line-height: 1;
+  vertical-align: -0.125em;
+
+  svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+  }
+}
+
 // Social (bottom)
 
 .social {
