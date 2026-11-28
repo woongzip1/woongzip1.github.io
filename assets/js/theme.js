@@ -13,19 +13,29 @@ let toggleThemeSetting = () => {
 };
 
 // Change the theme setting and apply the theme.
-let setThemeSetting = (themeSetting) => {
+// `animate` is false only for the first call from initTheme(), see applyTheme().
+let setThemeSetting = (themeSetting, animate = true) => {
   localStorage.setItem("theme", themeSetting);
 
   document.documentElement.setAttribute("data-theme-setting", themeSetting);
 
-  applyTheme();
+  applyTheme(animate);
 };
 
 // Apply the computed dark or light theme to the website.
-let applyTheme = () => {
+//
+// The colour cross-fade (transTheme) is for a theme the reader switches to.
+// It must not run on page load: it puts `transition: all` on every element,
+// so anything that settles in the first moments (the web fonts arriving,
+// which resizes the 62ch paragraphs; the navbar padding set by
+// progress-bar.js) slides into place instead of snapping, and the text
+// visibly shudders while it rewraps.
+let applyTheme = (animate = true) => {
   let theme = determineComputedTheme();
 
-  transTheme();
+  if (animate) {
+    transTheme();
+  }
   setHighlight(theme);
   setGiscusTheme(theme);
   setSearchTheme(theme);
@@ -280,7 +290,7 @@ let determineComputedTheme = () => {
 let initTheme = () => {
   let themeSetting = determineThemeSetting();
 
-  setThemeSetting(themeSetting);
+  setThemeSetting(themeSetting, false);
 
   // Add event listener to the theme toggle button.
   document.addEventListener("DOMContentLoaded", function () {

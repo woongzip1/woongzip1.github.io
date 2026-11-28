@@ -24,6 +24,13 @@
 <!-- Fonts & Icons -->
 <link defer rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}">
 <link defer rel="stylesheet" href="{{ '/assets/css/scholar-icons.css' | relative_url | bust_file_cache }}">
+{%- comment -%}
+  Open the font connections early: the sooner Newsreader / IBM Plex arrive,
+  the shorter the window in which the page shows the fallback fonts and then
+  rewraps when they swap in (display=swap).
+{%- endcomment -%}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link
   defer
   rel="stylesheet"
