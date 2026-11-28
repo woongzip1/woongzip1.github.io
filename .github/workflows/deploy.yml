@@ -28,25 +28,9 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true # runs 'bundle install' and caches gems
 
-      # ----- 🔻 새로 추가된 부분 시작 🔻 -----
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
-          cache: "pip"
-      
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          cache: "npm"
-
-      - name: Install Dependencies
-        run: |
-          sudo apt-get update && sudo apt-get install -y imagemagick
-          pip install jupyter
-          npm install -g prettier
-      # ----- 🔺 새로 추가된 부분 끝 🔺 -----
+      # jekyll-imagemagick builds the responsive .webp copies of assets/img/.
+      - name: Install ImageMagick
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
 
       - name: Setup Pages
         id: pages
