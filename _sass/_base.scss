@@ -346,6 +346,18 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+// On phones the portrait used to span the full width and fill the first
+// screen before a word of the bio. Keep it to a smaller block on the left,
+// in line with the name above it; the icons stay flush with its right edge.
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    width: 60%;
+    margin: 0 0 1.5rem;
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;
@@ -642,6 +654,15 @@ footer.fixed-bottom {
       color: var(--global-theme-color);
       text-decoration: none;
     }
+  }
+
+  // On phones the pinned footer wraps to two lines and permanently covers the
+  // bottom of a small screen, so there it sits after the content instead.
+  // (body's 70px bottom padding, which made room for it, is dropped in
+  // _layout.scss at the same breakpoint.)
+  @media (max-width: 575.98px) {
+    position: static;
+    margin-top: 3rem;
   }
 }
 

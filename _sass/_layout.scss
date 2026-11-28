@@ -3,9 +3,15 @@
  ******************************************************************************/
 
 body {
+  // Room for the fixed footer; not needed on phones, where it is static
+  // (see footer.fixed-bottom in _base.scss).
   padding-bottom: 70px;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
+
+  @media (max-width: 575.98px) {
+    padding-bottom: 0;
+  }
 
   h1,
   h2,
